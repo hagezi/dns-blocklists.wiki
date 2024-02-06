@@ -1,6 +1,6 @@
 # FAQ
 
-## Why are CMPs (Consent Management Platform/Provider) used for cookie consent solutions not blocked in the lists?
+## Why are CMPs (Consent Management Platform/Provider) used for cookie consent solutions not blocked in the lists?<a name="cmps"></a>
 
 Network-wide blocking of CMPs (Consent Management Plattform/Provider) used for cookie consent solutions breaks a lot of things and takes away the user's freedom to decide what he wants to allow and what not - blocking usually allows everything ([#1979](https://github.com/hagezi/dns-blocklists/issues/1979#issuecomment-1870498567)).
 
