@@ -1,1 +1,1 @@
-Welcome to the dns-blocklists wiki!
+# [FAQ](https://github.com/hagezi/dns-blocklists/wiki/FAQ)
