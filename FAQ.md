@@ -8,10 +8,10 @@ Furthermore, I regularly analyse logs in several networks to find potentially bl
 
 The total base list from which the domains for the individual lists are extracted currently comprises ~16M domains. This also includes the domains from the top 1M lists of the last 12 months. This merged top list is used, among other things, to identify popular domains.
 
-The list of base sources used can be found here:
+The list of base sources used can be found here:            
 https://github.com/hagezi/dns-blocklists/blob/main/sources.md
 
-The statistics of the compilation of the lists can be viewed here:
+The statistics of the compilation of the lists can be viewed here:         
 https://github.com/hagezi/dns-blocklists/blob/main/statistics.md
 
 ## Which version of the lists should I use? <a name="whatshouldiuse"></a>
