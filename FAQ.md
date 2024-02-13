@@ -1,6 +1,6 @@
 # FAQ
 
-## Which sources are used for the lists and how are the lists compiled on the basis of these sources? <a name="sources"></a>
+## <a name="sources"></a> Which sources are used for the lists and how are the lists compiled on the basis of these sources? 
 
 My lists are not a blunt one-to-one copy from other sources. The versions are compiled individually using basic sources, own extensions, domain categories and Top 1M lists (Umbrella, Cloudflare, Tranco, Chrome, ...).
 False positives and dead domains are removed. Domains reported by the community have been added.                
@@ -14,7 +14,7 @@ https://github.com/hagezi/dns-blocklists/blob/main/sources.md
 The statistics of the compilation of the lists can be viewed here:         
 https://github.com/hagezi/dns-blocklists/blob/main/statistics.md
 
-## Which version of the lists should I use? <a name="whatshouldiuse"></a>
+## <a name="whatshouldiuse"></a> Which version of the lists should I use? 
 
 - Use [Light](https://github.com/hagezi/dns-blocklists#light) if you have to pay attention to the size of the list, because the AdBlocker does not support large lists, or light protection is sufficient for you.
 - Use [Normal](https://github.com/hagezi/dns-blocklists#normal) if there is no admin nearby who can unblock something from time to time. E.g. for grandma and grandpa or the whole home or family network.
@@ -35,7 +35,7 @@ Another recommendation is to combine the main lists with the [Threat Intelligenc
 
 ---
 
-## Why are referral domains (affiliate and tracking links) not blocked in the lists? <a name="referral"></a>
+## <a name="referral"></a> Why are referral domains (affiliate and tracking links) not blocked in the lists? 
 
 Affiliate and tracking links (referral domains) that appear frequently on offer web pages like Slickdeals, in emails or in search results are allowed in my lists. These are mostly called only after manual clicking on a link and are not used to display advertising.
 If these are blocked, the first hit links from search results, for example, no longer work. Furthermore, some of these domains are also used to unsubscribe from newsletters.
@@ -46,7 +46,7 @@ The referral domain allowlist can be found [here](https://github.com/hagezi/dns-
 
 ---
 
-## Why are CMPs (Consent Management Platform/Provider) used for cookie consent solutions not blocked in the lists? <a name="cmps"></a>
+## <a name="cmps"></a> Why are CMPs (Consent Management Platform/Provider) used for cookie consent solutions not blocked in the lists? 
 
 Network-wide blocking of CMPs (Consent Management Plattform/Provider) used for cookie consent solutions breaks a lot of things and takes away the user's freedom to decide what he wants to allow and what not - blocking usually allows everything ([#1979](https://github.com/hagezi/dns-blocklists/issues/1979#issuecomment-1870498567)).
 
