@@ -46,9 +46,9 @@ The referral domain allowlist can be found here:
 
 | Format | Links |
 |:-------|:-----|
-| Adblock | [Link](https://github.com/hagezi/dns-blocklists/blob/main/adblock/whitelist-referral.txt) |
-| Wildcard<br>Domains | [Link](https://github.com/hagezi/dns-blocklists/blob/main/wildcard/whitelist-referral-onlydomains.txt) |
-| Domains<br>Subdomains | [Link](https://github.com/hagezi/dns-blocklists/blob/main/domains/whitelist-referral.txt) |
+| Adblock | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/whitelist-referral.txt) |
+| Wildcard<br>Domains | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/whitelist-referral-onlydomains.txt) |
+| Domains<br>Subdomains | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/whitelist-referral.txt) |
 
 ---
 
