@@ -42,7 +42,13 @@ If these are blocked, the first hit links from search results, for example, no l
           
 Referral domains have been removed from all lists. Only a few domains that also function as normal trackers are blocked in the aggressive lists.
          
-The referral domain allowlist can be found [here](https://github.com/hagezi/dns-blocklists/blob/main/adblock/whitelist-referral.txt).
+The referral domain allowlist can be found here:
+
+| Format | Links |
+|:-------|:-----|
+| Adblock | [Link](https://github.com/hagezi/dns-blocklists/blob/main/adblock/whitelist-referral.txt) |
+| Wildcard<br>Domains | [Link](https://github.com/hagezi/dns-blocklists/blob/main/wildcard/whitelist-referral-onlydomains.txt) |
+| Domains<br>Subdomains | [Link](https://github.com/hagezi/dns-blocklists/blob/main/domains/whitelist-referral.txt) |
 
 ---
 
