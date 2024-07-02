@@ -60,7 +60,7 @@ Blocking or automatic allow/deny is reserved for content blockers with correspon
 
 ---
 
-# <a name="availablelists"></a> Which lists are available in the various online DNS services?
+## <a name="availablelists"></a> Which lists are available in the various online DNS services?
 
 **Availability of the lists in the respective DNS services:** <a name="availablelists"></a>
 
