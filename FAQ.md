@@ -57,3 +57,19 @@ The referral domain allowlist can be found here:
 Network-wide blocking of CMPs (Consent Management Plattform/Provider) used for cookie consent solutions breaks a lot of things and takes away the user's freedom to decide what he wants to allow and what not - blocking usually allows everything ([#1979](https://github.com/hagezi/dns-blocklists/issues/1979#issuecomment-1870498567)).
 
 Blocking or automatic allow/deny is reserved for content blockers with corresponding filter lists. These can be used to decide which sites are excluded from blocking a specific CMP domain and which are not. You only have to look at the exclusions in the known cookie filter lists to see why network wide blocking via DNS is not a good idea.
+
+---
+
+# <a name="availablelists"></a> Which lists are available in the various online DNS services?
+
+**Availability of the lists in the respective DNS services:** <a name="availablelists"></a>
+
+| DNS Service | Light | Normal | Pro | Pro<br>++ | Ultimate | TIF | Bypass | DynDNS | Hoster | Abused<br>TLDs | Anti<br>Piracy | Gambling |
+| ------------------- | ----- | ------ | --- | ----- | -------- | --- | ------ | ------ | ------ | -------------- | -------------- | -------- |
+| AdGuard DNS         | :x:            | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle:   | :green_circle:   | :green_circle: | :green_circle: | :green_circle:   | :green_circle:   |
+| ControlD            | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :yellow_square:  | :yellow_square:  | :x:            | :x:            | :yellow_square:  | :yellow_square:  |
+| NextDNS             | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :x:            | :x:              | :x:              | :x:            | :x:            | :x:              | :x:              |
+| RethinkDNS          | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :x:              | :green_circle:   | :green_circle: | :x:            | :x:              | :x:              |
+| DNSwarden           | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :x:              | :x:              | :x:            | :x:            | :x:              | :x:              |
+
+:yellow_square: Are included in the ControlD native lists of the respective category.
