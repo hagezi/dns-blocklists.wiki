@@ -64,7 +64,7 @@ Blocking or automatic allow/deny is reserved for content blockers with correspon
 
 **Availability of the lists in the respective DNS services:** <a name="availablelists"></a>
 
-| DNS<br>Service | Light | Normal | Pro | Pro<br>++ | Ultimate | TIF | Bypass | DynDNS | Hoster | Abused<br>TLDs | Anti<br>Piracy | Gambling |
+| DNS<br>Service | Light | Normal | Pro | Pro<br>++ | Ulti<br>mate | TIF | Bypass | DynDNS | Hoster | Abused<br>TLDs | Anti<br>Piracy | Gambling |
 | ------------------- | ----- | ------ | --- | ----- | -------- | --- | ------ | ------ | ------ | -------------- | -------------- | -------- |
 | AdGuard DNS         | :x:            | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle:   | :green_circle:   | :green_circle: | :green_circle: | :green_circle:   | :green_circle:   |
 | ControlD            | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :yellow_square:  | :yellow_square:  | :x:            | :x:            | :yellow_square:  | :yellow_square:  |
