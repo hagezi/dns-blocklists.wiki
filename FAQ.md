@@ -74,5 +74,5 @@ Blocking or automatic allow/deny is reserved for content blockers with correspon
 | Rethink<br>DNS          | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :x:              | :green_circle:   | :green_circle: | :x:            | :x:              | :x:              |
 | DNS<br>warden           | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :x:              | :x:              | :x:            | :x:            | :x:              | :x:              |
 
-:yellow_square: Are included in the ControlD native lists of the respective category.
-:notebook: Available as [ControlD folder](https://github.com/hagezi/dns-blocklists/tree/main/controld)
+:yellow_square: Are included in the ControlD native lists of the respective category.                        
+:notebook: Available as [ControlD folder](https://github.com/hagezi/dns-blocklists/tree/main/controld).
