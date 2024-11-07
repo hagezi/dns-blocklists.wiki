@@ -75,3 +75,10 @@ Blocking or automatic allow/deny is reserved for content blockers with correspon
 
 :yellow_square: Are included in the ControlD native lists of the respective category.                        
 :notebook: Available as [ControlD folder](https://github.com/hagezi/dns-blocklists/tree/main/controld).
+
+## <a name="usedblocklists"></a> What blocklists do I use?
+
+For the family (for my devices I use the Ultimate instead of the Pro):
+
+![grafik](https://github.com/user-attachments/assets/eab7272b-9ebf-488e-83c7-079092c7eead)
+
