@@ -79,5 +79,5 @@ Blocking or automatic allow/deny is reserved for content blockers with correspon
 
 For the family (for my devices I use the Ultimate instead of the Pro++):
 
-![grafik](https://github.com/user-attachments/assets/52d38de9-c883-4e34-a784-62dc567f9b07)
+![grafik](https://github.com/user-attachments/assets/8a4c645b-d451-4a5e-ab09-e172a19ed6d8)
 
