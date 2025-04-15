@@ -39,7 +39,7 @@ If these are blocked, the first hit links from search results, for example, no l
           
 Referral domains have been removed from all lists. Only a few domains that also function as pure non link tracker are blocked in the aggressive lists (Pro++ and Ultimate). E.g. `ad.doubleclick.net`, `adservice.google.*`, `app.adjust.*`, `...`
          
-The referral domain allowlist can be found here:
+The referral domain **allowlist** can be found here:
 
 | Format | Links |
 |:-------|:-----|
@@ -48,6 +48,15 @@ The referral domain allowlist can be found here:
 | Wildcard<br>Domains | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt) |
 | Domains<br>Subdomains | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/whitelist-referral.txt) |
 | ControlD<br>folder | [Link](https://github.com/hagezi/dns-blocklists/blob/main/controld/referral-allow-folder.json) |
+
+If you wish to block referral domains in your environment (**not recommended**), you can use the blocklists below. I recommend applying these lists in browser content blockers like uBlock Origin, rather than implementing them network-wide at the DNS level.
+
+| Format | Links |
+|:-------|:-----|
+| Adblock | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/blocklist-referral-native.txt) |
+| Wildcard<br>Domains | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/blocklist-referral-onlydomains.txt) |
+| Domains<br>Subdomains | [Link](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/blocklist-referral.txt) |
+
 ---
 
 ## <a name="cmps"></a> Why are CMPs (Consent Management Platform/Provider) used for cookie consent solutions not blocked in the lists? 
