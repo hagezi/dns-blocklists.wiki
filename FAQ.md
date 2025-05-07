@@ -11,8 +11,7 @@ The total base list from which the domains for the individual lists are extracte
 The list of base sources used can be found here:            
 https://github.com/hagezi/dns-blocklists/blob/main/sources.md
 
-The statistics of the compilation of the lists can be viewed here:         
-https://github.com/hagezi/dns-blocklists/blob/main/statistics.md
+---
 
 ## <a name="whatshouldiuse"></a> Which version of the lists should I use? 
 
