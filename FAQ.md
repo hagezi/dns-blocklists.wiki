@@ -82,8 +82,6 @@ Blocking or automatic allow/deny is reserved for content blockers with correspon
 
 ## <a name="usedblocklists"></a> What blocklists do I use?
 
-For the family (for my devices I use the Ultimate instead of the Pro++):
+<img width="461" height="878" alt="grafik" src="https://github.com/user-attachments/assets/78e08664-8d11-4a83-8b9b-61cc40758422" />
 
-![grafik](https://github.com/user-attachments/assets/8a4c645b-d451-4a5e-ab09-e172a19ed6d8)
-
-Source: https://adguard-dns.io
+Used DNS: https://adguard-dns.io
