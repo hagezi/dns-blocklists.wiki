@@ -82,6 +82,6 @@ Blocking or automatic allow/deny is reserved for content blockers with correspon
 
 ## <a name="usedblocklists"></a> What blocklists do I use?
 
-<img width="461" height="878" alt="grafik" src="https://github.com/user-attachments/assets/78e08664-8d11-4a83-8b9b-61cc40758422" />
-
+<img width="687" height="1192" alt="grafik" src="https://github.com/user-attachments/assets/9fddd4c8-d5a1-4692-8e7e-0753615c3f30" />
+                
 Used DNS: https://adguard-dns.io
