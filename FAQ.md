@@ -25,7 +25,7 @@ Another important recommendation is to combine one main list with the [Threat In
 **Further additional options to the main lists depending on the use case are:**
       
 - **Security:** In addition to the [Threat Intelligence Feeds](https://github.com/hagezi/dns-blocklists#tif) list, use the [Dynamic DNS](https://github.com/hagezi/dns-blocklists#dyndns), [Badware Hoster](https://github.com/hagezi/dns-blocklists#hoster), [Most Abused TLDs](https://github.com/hagezi/dns-blocklists#tlds) and [Newly Registered Domains (NRDs)](https://github.com/hagezi/dns-blocklists#nrd) list to further protect yourself from malicious things.
-- **Protection of children:** Use the [Gambling](https://github.com/hagezi/dns-blocklists#gambling), [Anti Piracy](https://github.com/hagezi/dns-blocklists#piracy), [Safesearch](https://github.com/hagezi/dns-blocklists#safesearch), [DoH/VPN/TOR/Proxy Bypass](https://github.com/hagezi/dns-blocklists#bypass) and [NSFW](https://github.com/hagezi/dns-blocklists#nsfw) lists in addition to block gambling, piracy, no safesearch engines, DNS bypassing, porn, shock and adult sites.
+- **Protection of children:** Use the [Gambling](https://github.com/hagezi/dns-blocklists#gambling), [Anti Piracy](https://github.com/hagezi/dns-blocklists#piracy), [Safesearch](https://github.com/hagezi/dns-blocklists#safesearch), [DoH/VPN/TOR/Proxy Bypass](https://github.com/hagezi/dns-blocklists#bypass), [Social Networks](https://github.com/hagezi/dns-blocklists#social) and [NSFW](https://github.com/hagezi/dns-blocklists#nsfw) lists in addition to block gambling, piracy, no safesearch engines, DNS bypassing, porn, shock and adult sites.
 
 ---
 
