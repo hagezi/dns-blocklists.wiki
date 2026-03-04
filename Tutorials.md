@@ -1,5 +1,5 @@
-Here you can find various Tutorials.
+# Here you can find various Tutorials.
 
-# Host your own DNS at Home
+## Host your own DNS at Home
 
-# Host your own DNS in a Datacenter
+## Host your own DNS in a Datacenter
