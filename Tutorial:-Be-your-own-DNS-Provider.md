@@ -1,5 +1,3 @@
-# Here you can find Tutorials on how to be your own DNS Provider.
-
 ## Host your own DNS at Home
 
 <details>
