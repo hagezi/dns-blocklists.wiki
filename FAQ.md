@@ -36,7 +36,7 @@ If these are blocked, the first hit links from search results, for example, no l
           
 All referral domains have been removed from the Light and Normal lists. Starting with the Pro list, some referral domains remain blocked if, although they can theoretically be used for link tracking, they are primarily used for other forms of tracking or are commonly associated with scam or spam links. Starting with the Pro++ list, all referral domains that are not used exclusively for link tracking are also blocked, including `ad.doubleclick.net`, `adservice.google.*`, `app.adjust.*`, `analytics.adjust.*` and others.
          
-The referral domain **allowlist** containing all known link trackers can be found here.
+The referral domain **allowlist** containing all known link trackers can be found here:
 
 | Format | Links |
 |:-------|:-----|
