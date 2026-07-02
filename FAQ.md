@@ -34,9 +34,9 @@ Another important recommendation is to combine one main list with the [Threat In
 Affiliate and tracking links (referral domains) that appear frequently on offer web pages like Slickdeals, in emails or in search results are allowed in my lists. These are mostly called only after manual clicking on a link and are not used to display advertising.
 If these are blocked, the first hit links from search results, for example, no longer work. Furthermore, some of these domains are also used to unsubscribe from newsletters.
           
-Referral domains have been removed from all lists. Only a few domains that also function as pure non link tracker are blocked in the aggressive lists (Pro++ and Ultimate). E.g. `ad.doubleclick.net`, `adservice.google.*`, `app.adjust.*`, `...`
+All referral domains have been removed from the Light and Normal lists. Starting with the Pro list, some referral domains remain blocked if, although they can theoretically be used for link tracking, they are primarily used for other forms of tracking or are commonly associated with scam or spam links. Starting with the Pro++ list, all referral domains that are not used exclusively for link tracking are also blocked, including `ad.doubleclick.net`, `adservice.google.*`, `app.adjust.*`, `analytics.adjust.*` and others.
          
-The referral domain **allowlist** can be found here:
+The referral domain **allowlist** containing all known link trackers can be found here.
 
 | Format | Links |
 |:-------|:-----|
